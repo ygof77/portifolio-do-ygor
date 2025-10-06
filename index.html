@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: cyan;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            padding-left: 50px;
+            position: relative;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 50vh;
+            text-align: center;
+            padding-left: 0;
+            position: relative;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            animation: mudarCor 5s infinite alternate;
+        }
+
+        @keyframes mudarCor {
+            0% {
+                color: red;
+                text-shadow: 0 0 20px red;
+            }
+
+            20% {
+                color: orange;
+                text-shadow: 0 0 20px orange;
+            }
+
+            40% {
+                color: yellow;
+                text-shadow: 0 0 20px yellow;
+            }
+
+            60% {
+                color: green;
+                text-shadow: 0 0 20px green;
+            }
+
+            80% {
+                color: blue;
+                text-shadow: 0 0 20px blue;
+            }
+
+            100% {
+                color: purple;
+                text-shadow: 0 0 20px purple;
+            }
+        }
+
+        header img {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+        }
+
+        .projetos-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .projeto iframe {
+            max-width: 100%;
+        }
+
+        .content{
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            width: 60vw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>YGOR FARIAS</h1>
+        <img src="imagens/minha_foto.jpg" alt="Foto de Ygor Farias">
+    </header>
+    <div class="content">
+        <div class="container">
+            <section id="home">
+                <h2>Bem-vindo ao meu portfólio!</h2>
+                <p>SOU PROGRAMADOR DE JOGOS E DE ARTEFATOS DIGITAIS.</p>
+            </section>
+            <section id="sobre">
+                <h2>Sobre mim</h2>
+                <p>OLÁ, PESSOAL! COMO VOCÊS PODEM VER, ME CHAMO YGOR, TENHO 19 ANOS E, ATUALMENTE, ESTOU FINALIZANDO O
+                    ENSINO
+                    MÉDIO TÉCNICO NO COLÉGIO ESTADUAL JOSÉ LEITE LOPES - NAVE.
+                    LÁ TIVE E ESTOU TENDO A OPORTUNIDADE DE APRENDER, DO ZERO, COMO CRIAR PROJETOS, PROGRAMAR JOGOS E CRIAR
+                    SITES. ALÉM DISSO, TAMBÉM ADQUIRI ALGUMAS TÉCNICAS DE DESIGN.
+                </p>
+            </section>
+            <section id="projetos">
+                <h2>Projetos</h2>
+                <div class="projetos-grid">
+                    <div class="projeto">
+                        <h3>Projeto 1</h3>
+                        <p>NUTRIMUNDI É UM SITE DE DOAÇÕES VOLTADO PARA AJUDAR QUEM PRECISA. CARREGAMOS O LEMA DE QUE
+                            NINGUÉM
+                            DEVE PASSAR DIFICULDADES SOZINHO.</p>
+                        <p>NO INÍCIO DO SITE, TEMOS UMA TELA DE LOGIN PARA IDENTIFICAÇÃO. LOGO APÓS O LOGIN, O USUÁRIO TEM
+                            ACESSO À TELA INICIAL, QUE DIRECIONA PARA TODAS AS OUTRAS PÁGINAS.</p>
+                        <iframe width="600" height="320" src="https://www.youtube.com/embed/-fncM-h8ihg"
+                            title="YouTube video" frameborder="0" allowfullscreen></iframe>
+                        <p><strong>Integrantes:</strong> Lavínia Justino, Luiz Fernando, Pedro de Souza e Ygor Farias</p>
+                    </div>
+                    <div class="projeto">
+                        <h3>Projeto 2</h3>
+                        <p>ESSE PROJETO FOI UMA PROPOSTA DO MEU MENTOR, NO QUAL EU TINHA O OBJETIVO DE RECRIAR O FAMOSO JOGO
+                            DONKEY KONG.</p>
+                        <p>DEDIQUEI MUITO TEMPO A ESSE PROJETO, POIS O DESENVOLVI COMPLETAMENTE DO ZERO E SOZINHO. NÃO POSSO
+                            DEIXAR DE DIZER QUE ELE ME TROUXE MUITAS EXPERIÊNCIAS E APRENDIZADO.</p>
+                        <iframe width="600" height="320" src="https://www.youtube.com/embed/y2hsNjVihBE
+                        " title="YouTube video" frameborder="0" allowfullscreen></iframe>
+                        <p><strong>Integrantes:</strong> Ygor Farias</p>
+                    </div>
+                    <div class="projeto">
+                        <h3>Projeto 3</h3>
+                        <p>ESSE PROJETO FOI UMA DAS MINHAS PRIMEIRAS CRIAÇÕES: UM MINI-GAME EM QUE O JOGADOR CONTROLA UMA
+                            TORRETA QUE PRECISA DERRUBAR O AVIÃO ANTES QUE ELE TOQUE NA BORDA.</p>
+                        <iframe width="600" height="320" src="https://www.youtube.com/embed/3E81kW22BqI
+                        " title="YouTube video" frameborder="0" allowfullscreen></iframe>
+                        <p><strong>Integrantes:</strong> Ygor Farias</p>
+                    </div>
+                </div>
+            </section>
+            <section id="contato">
+                <h2>Contato</h2>
+                <p>Email: ygorf7785@gmail.com</p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/ygor06" target="_blank">Clique aqui para visualizar meu
+                        LinkedIn</a></p>
+            </section>
+            <footer>
+                <p>&copy; 2025 - Ygor Farias</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
